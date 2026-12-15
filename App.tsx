@@ -3,10 +3,10 @@ import { ActivityIndicator, StyleSheet, Text } from 'react-native'
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context'
 import { useState } from 'react'
 
-import CurrentWeatherCard from './src/components/CurrentWeatherCard';
-import SearchBar from './src/components/SearchBar';
-import { fetchCurrentWeather, findPlaceByName } from './src/services/weatherService';
-import { CurrentWeather, Place } from './src/types/weather';
+import CurrentWeatherCard from './src/components/CurrentWeatherCard'
+import SearchBar from './src/components/SearchBar'
+import { fetchCurrentWeather, findPlaceByName } from './src/services/weatherService'
+import { CurrentWeather, Place } from './src/types/weather'
 
 export default function App() {
   const [place, setPlace] = useState<Place | null>(null)
